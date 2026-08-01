@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:I[282,["177","static/chunks/app/layout-6a3f55fe14d994ff.js"],"Analytics"]
+:HL["/plany-landing-ui/_next/static/css/b9314ea5dc906bcb.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/plany-landing-ui/_next/static/css/b9314ea5dc906bcb.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_6b6c08 h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-plany-neutral text-plany-primary","children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RduVbrHVQs65Z7s4XC80-"}

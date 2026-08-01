@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[2194,["584","static/chunks/app/blog/layout-725768b7381af3a3.js"],"BlogThemeToggle"]
+3:I[7121,[],""]
+4:I[4581,[],""]
+0:{"rsc":["$","$1","c",{"children":[null,["$","div",null,{"data-blog-theme-scope":true,"className":"contents","suppressHydrationWarning":true,"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem(\"plany-blog-theme\")===\"light\"){document.currentScript.parentElement.classList.add(\"blog-light\")}}catch(e){}"}}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RduVbrHVQs65Z7s4XC80-"}
