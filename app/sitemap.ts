@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog/posts";
 
-const BASE_URL = "https://plany.space";
+export const dynamic = "force-static";
 
+const BASE_URL = "https://plany.space";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     "",
